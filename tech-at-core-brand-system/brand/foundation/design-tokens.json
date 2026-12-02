@@ -1,0 +1,146 @@
+{
+  "brand": {
+    "name": "tech.at.core",
+    "tagline": "Tech that feels human.",
+    "guideline_version": "2026"
+  },
+  "colors": {
+    "primary": {
+      "forest_green": {
+        "name": "Forest Green",
+        "hex": "#00943C"
+      },
+      "pine_green": {
+        "name": "Pine Green",
+        "hex": "#064B32"
+      }
+    },
+    "secondary": {
+      "mint_green": {
+        "name": "Mint Green",
+        "hex": "#4EE796"
+      },
+      "soft_mint": {
+        "name": "Soft Mint",
+        "hex": "#E9FFEF"
+      }
+    },
+    "neutral": {
+      "pure_white": {
+        "name": "Pure White",
+        "hex": "#FFFFFF"
+      },
+      "warm_off_white": {
+        "name": "Warm Off-White",
+        "hex": "#F4F1EE"
+      },
+      "charcoal": {
+        "name": "Charcoal",
+        "hex": "#252525"
+      },
+      "graphite_grey": {
+        "name": "Graphite Grey",
+        "hex": "#686868"
+      }
+    }
+  },
+  "typography": {
+    "primary": "Geist",
+    "secondary": "Manrope",
+    "hierarchy": [
+      {
+        "name": "Display / Hero",
+        "family": "Geist",
+        "size_px": 120,
+        "line_height_px": 120,
+        "weight": "ExtraBold"
+      },
+      {
+        "name": "H1 / Page title",
+        "family": "Geist",
+        "size_px": 72,
+        "line_height_px": 72,
+        "weight": "ExtraBold"
+      },
+      {
+        "name": "H2 / Section title",
+        "family": "Geist",
+        "size_px": 54,
+        "line_height_px": 54,
+        "weight": "Bold"
+      },
+      {
+        "name": "H3 / Subsection",
+        "family": "Geist",
+        "size_px": 32,
+        "line_height_px": 32,
+        "weight": "Bold"
+      },
+      {
+        "name": "H4 / Component title",
+        "family": "Geist",
+        "size_px": 24,
+        "line_height_px": 24,
+        "weight": "Bold"
+      },
+      {
+        "name": "H5 / Card heading",
+        "family": "Geist",
+        "size_px": 20,
+        "line_height_px": 20,
+        "weight": "Bold"
+      },
+      {
+        "name": "Body Large",
+        "family": "Manrope",
+        "size_px": 20,
+        "line_height_px": 27,
+        "weight": "Regular"
+      },
+      {
+        "name": "Body Regular",
+        "family": "Manrope",
+        "size_px": 16,
+        "line_height_px": 24,
+        "weight": "Regular"
+      },
+      {
+        "name": "Body Small",
+        "family": "Manrope",
+        "size_px": 14,
+        "line_height_px": 21,
+        "weight": "Regular"
+      }
+    ]
+  },
+  "logo": {
+    "primary_minimum_print_width_mm": 10,
+    "primary_minimum_digital_width_px": 45,
+    "primary_clearspace": "one-third of logo width on all sides",
+    "horizontal_minimum_print_width_mm": 10,
+    "horizontal_minimum_digital_width_px": 120,
+    "horizontal_clearspace": "half the height of the logomark on all sides"
+  },
+  "patterns": {
+    "core_flow_hero": {
+      "opacity": 1.0,
+      "usage": "one per layout; covers, title slides and key visual sections"
+    },
+    "core_flow_ambient": {
+      "opacity_range": [
+        0.1,
+        0.15
+      ],
+      "usage": "subtle backgrounds; never reduce body-text contrast"
+    }
+  },
+  "imagery": {
+    "direction": [
+      "quiet architecture",
+      "deep nature",
+      "natural light",
+      "human scale",
+      "rich, restrained tones"
+    ]
+  }
+}
